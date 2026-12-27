@@ -159,7 +159,7 @@ function setDrawer(mode) {
   state.drawerMode = mode;
   const open = mode !== null;
   els.drawer.hidden = !open;
-  els.floatingBar.hidden = open;
+  updateFloatingBar();
   els.docList.hidden = mode !== 'doc';
   els.outlineList.hidden = mode !== 'outline';
   els.btnDoc.setAttribute('aria-pressed', String(mode === 'doc'));
@@ -175,6 +175,13 @@ function setDrawer(mode) {
   }
 }
 
+
+/* 滚动超过顶部按钮区后，左侧竖排浮动按钮出现；抽屉打开时隐藏 */
+function updateFloatingBar() {
+  els.floatingBar.hidden = state.drawerMode !== null || els.main.scrollTop < 240;
+}
+els.main.addEventListener('scroll', updateFloatingBar, { passive: true });
+
 function toggleDrawer(mode) {
   setDrawer(state.drawerMode === mode ? null : mode);
 }
@@ -183,6 +190,8 @@ els.btnDoc.addEventListener('click', () => toggleDrawer('doc'));
 els.btnOutline.addEventListener('click', () => toggleDrawer('outline'));
 $('floatDoc').addEventListener('click', () => setDrawer('doc'));
 $('floatOutline').addEventListener('click', () => setDrawer('outline'));
+$('floatEdit').addEventListener('click', () => $('btnEdit').click());
+$('floatRedeploy').addEventListener('click', () => $('btnRedeploy').click());
 $('drawerClose').addEventListener('click', () => setDrawer(null));
 
 /* highlight:start — 零依赖语法高亮（运行时对代码块做，不改数据、不改原文）
