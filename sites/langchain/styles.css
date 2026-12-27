@@ -1,4 +1,4 @@
-/* LangGraph 文档 — 纯静态阅读界面（桌面端）
+/* LangGraph 文档 — 纯静态阅读界面（桌面 + 移动端响应式）
    深色为默认主题，浅色通过 [data-theme="light"] 切换。 */
 
 :root {
@@ -77,7 +77,6 @@ html, body { height: 100%; }
 
 body {
   margin: 0;
-  min-width: 1024px; /* 桌面端专用，不做手机适配 */
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
@@ -661,3 +660,62 @@ html[data-theme="dark"] .note-body code { color: #7ee2a0; }
 }
 .modal input:focus { border-color: var(--accent); }
 .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+
+/* ---------- 移动端适配 ---------- */
+
+@media (max-width: 900px) {
+  body { min-width: 0; font-size: 15.5px; }
+  .topbar { gap: 12px; padding: 0 12px; }
+  .brand { font-size: 15.5px; gap: 8px; }
+  .brand-mark { width: 29px; height: 29px; }
+  .search-wrap { flex: 1 1 auto; width: auto; min-width: 0; }
+  .search-results { width: min(500px, calc(100vw - 24px)); max-height: 65vh; }
+  .topbar-btn { padding: 0 11px; flex: none; }
+  .main-inner { padding: 18px 14px 36px; }
+  .head-card { padding: 22px 20px 0; }
+  .note-title { font-size: 24px; -webkit-line-clamp: 3; }
+  .note-meta { font-size: 13px; gap: 4px 14px; }
+  .head-actions { flex-wrap: wrap; gap: 8px; }
+  .head-actions .action-btn { flex: 1 1 42%; justify-content: center; height: 40px; padding: 0 8px; font-size: 14px; }
+  .tabs { margin-top: 16px; }
+  .body-card { margin-top: 14px; padding: 22px 20px 26px; }
+  .note-body { font-size: 16px; line-height: 1.82; overflow-wrap: break-word; }
+  .note-body h1 { font-size: 23px; }
+  .note-body h2 { font-size: 20px; }
+  .note-body h3 { font-size: 18px; }
+  .note-body blockquote { padding: 11px 15px; }
+  .note-body ul, .note-body ol { padding-left: 1.45em; }
+  .note-body table { font-size: 14px; }
+  .note-body th, .note-body td { padding: 7px 10px; }
+  .code-block pre { padding: 14px 15px; font-size: 13.5px; }
+  .drawer {
+    position: fixed; top: var(--topbar-h); right: 0; bottom: 0; z-index: 45;
+    width: min(84vw, var(--drawer-w)); flex: none;
+    box-shadow: var(--shadow);
+  }
+  .floating-bar { left: 8px; gap: 6px; }
+  .float-btn { width: 60px; padding: 8px 0 7px; font-size: 11px; border-radius: 10px; }
+  .editor-modal { padding: 10px 10px 12px; }
+  .editor-head { flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .editor-title { max-width: calc(100vw - 150px); font-size: 16px; }
+  .editor-status { order: 5; flex-basis: 100%; }
+  .editor-grid { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; gap: 10px; }
+  .editor-text { font-size: 13.5px; padding: 11px 12px; }
+  .editor-preview { padding: 4px 14px 14px; }
+  .toast { max-width: calc(100vw - 32px); text-align: center; }
+}
+
+@media (max-width: 480px) {
+  .brand-name { display: none; }
+  .topbar-btn span { display: none; }
+  .topbar-btn { padding: 0 10px; }
+  #searchInput { font-size: 14px; }
+  .main-inner { padding: 14px 10px 32px; }
+  .head-card { padding: 18px 16px 0; }
+  .note-title { font-size: 21px; }
+  .body-card { padding: 18px 16px 22px; }
+  .note-body { font-size: 15.5px; }
+  .floating-bar { left: 6px; }
+  .float-btn { width: 54px; }
+  .editor-head .action-btn { padding: 0 11px; font-size: 14px; }
+}
