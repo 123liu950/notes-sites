@@ -176,9 +176,9 @@ function setDrawer(mode) {
 }
 
 
-/* 滚动超过顶部按钮区后，左侧竖排浮动按钮出现；抽屉打开时隐藏 */
+/* 滚动超过顶部按钮区后，左侧竖排浮动按钮出现；与右侧抽屉可同时展示 */
 function updateFloatingBar() {
-  els.floatingBar.hidden = state.drawerMode !== null || els.main.scrollTop < 240;
+  els.floatingBar.hidden = els.main.scrollTop < 240;
 }
 els.main.addEventListener('scroll', updateFloatingBar, { passive: true });
 
