@@ -1,0 +1,965 @@
+{
+ "total": 120,
+ "items": [
+  {
+   "index": 1,
+   "title": "001-课程介绍",
+   "duration_seconds": 248.384,
+   "file_size_bytes": 3874475,
+   "created_at": "2026-08-02T22:17:43",
+   "file": "notes/001.md"
+  },
+  {
+   "index": 2,
+   "title": "002-为什么需要LangChain",
+   "duration_seconds": 649.253,
+   "file_size_bytes": 9948666,
+   "created_at": "2026-08-02T22:17:43",
+   "file": "notes/002.md"
+  },
+  {
+   "index": 3,
+   "title": "003-大模型相关岗位介绍",
+   "duration_seconds": 256.604,
+   "file_size_bytes": 3953089,
+   "created_at": "2026-08-02T22:17:43",
+   "file": "notes/003.md"
+  },
+  {
+   "index": 4,
+   "title": "004-LangChain是什么",
+   "duration_seconds": 434.283,
+   "file_size_bytes": 6441748,
+   "created_at": "2026-08-02T22:17:44",
+   "file": "notes/004.md"
+  },
+  {
+   "index": 5,
+   "title": "005-LangChain的主要模块和API文档",
+   "duration_seconds": 256.906,
+   "file_size_bytes": 3821745,
+   "created_at": "2026-08-02T22:17:44",
+   "file": "notes/005.md"
+  },
+  {
+   "index": 6,
+   "title": "006-LangChain家族四大支柱",
+   "duration_seconds": 282.448,
+   "file_size_bytes": 4371984,
+   "created_at": "2026-08-02T22:17:44",
+   "file": "notes/006.md"
+  },
+  {
+   "index": 7,
+   "title": "007-conda的安装及虚拟环境的配置",
+   "duration_seconds": 1010.35,
+   "file_size_bytes": 9431087,
+   "created_at": "2026-08-02T22:17:44",
+   "file": "notes/007.md"
+  },
+  {
+   "index": 8,
+   "title": "008-大模型应用场景1：Agent开发",
+   "duration_seconds": 587.999,
+   "file_size_bytes": 5498321,
+   "created_at": "2026-08-02T22:17:44",
+   "file": "notes/008.md"
+  },
+  {
+   "index": 9,
+   "title": "009-大模型的应用场景2：Agent开发",
+   "duration_seconds": 354.197,
+   "file_size_bytes": 3425141,
+   "created_at": "2026-08-02T22:17:44",
+   "file": "notes/009.md"
+  },
+  {
+   "index": 10,
+   "title": "010-大模型开发的4个递进场景",
+   "duration_seconds": 243.09,
+   "file_size_bytes": 2286728,
+   "created_at": "2026-08-02T22:17:44",
+   "file": "notes/010.md"
+  },
+  {
+   "index": 11,
+   "title": "011-模型调用前的准备工作",
+   "duration_seconds": 664.787,
+   "file_size_bytes": 6264227,
+   "created_at": "2026-08-02T22:17:44",
+   "file": "notes/011.md"
+  },
+  {
+   "index": 12,
+   "title": "012-调用DeepSeek官网的DeepSeek模型",
+   "duration_seconds": 1018.1,
+   "file_size_bytes": 9414307,
+   "created_at": "2026-08-02T22:17:45",
+   "file": "notes/012.md"
+  },
+  {
+   "index": 13,
+   "title": "013-调用智谱和阿里云百炼平台的大模型",
+   "duration_seconds": 659.702,
+   "file_size_bytes": 6013606,
+   "created_at": "2026-08-02T22:17:45",
+   "file": "notes/013.md"
+  },
+  {
+   "index": 14,
+   "title": "014-ChatOpenAI兼容用法",
+   "duration_seconds": 515.135,
+   "file_size_bytes": 4681121,
+   "created_at": "2026-08-02T22:17:46",
+   "file": "notes/014.md"
+  },
+  {
+   "index": 15,
+   "title": "015-使用OpenRouter和CloseAI中转平台调用模型",
+   "duration_seconds": 1093.73,
+   "file_size_bytes": 10100702,
+   "created_at": "2026-08-02T22:17:46",
+   "file": "notes/015.md"
+  },
+  {
+   "index": 16,
+   "title": "016-LangChain1.x中init_chat_model方式",
+   "duration_seconds": 1029.76,
+   "file_size_bytes": 9561022,
+   "created_at": "2026-08-02T22:17:46",
+   "file": "notes/016.md"
+  },
+  {
+   "index": 17,
+   "title": "017-模型初始化常用的参数",
+   "duration_seconds": 752.489,
+   "file_size_bytes": 7092355,
+   "created_at": "2026-08-02T22:17:46",
+   "file": "notes/017.md"
+  },
+  {
+   "index": 18,
+   "title": "018-Ollama的安装与本地模型的调用",
+   "duration_seconds": 835.64,
+   "file_size_bytes": 7593107,
+   "created_at": "2026-08-02T22:17:47",
+   "file": "notes/018.md"
+  },
+  {
+   "index": 19,
+   "title": "019-测试invoke传递三种不同的参数类型",
+   "duration_seconds": 1327.53,
+   "file_size_bytes": 12332862,
+   "created_at": "2026-08-02T22:17:47",
+   "file": "notes/019.md"
+  },
+  {
+   "index": 20,
+   "title": "020-invoke的返回值的详细说明",
+   "duration_seconds": 521.125,
+   "file_size_bytes": 4871362,
+   "created_at": "2026-08-02T22:17:47",
+   "file": "notes/020.md"
+  },
+  {
+   "index": 21,
+   "title": "021-流式调用、批量调用与异步调用",
+   "duration_seconds": 1120.11,
+   "file_size_bytes": 10444781,
+   "created_at": "2026-08-02T22:17:47",
+   "file": "notes/021.md"
+  },
+  {
+   "index": 22,
+   "title": "022-profile属性、初始化model_kwargs与extra_body参数、调用的config参数",
+   "duration_seconds": 1610.44,
+   "file_size_bytes": 14918465,
+   "created_at": "2026-08-02T22:17:47",
+   "file": "notes/022.md"
+  },
+  {
+   "index": 23,
+   "title": "023-LangSmith的介绍与基本使用",
+   "duration_seconds": 527.023,
+   "file_size_bytes": 4810567,
+   "created_at": "2026-08-02T22:17:47",
+   "file": "notes/023.md"
+  },
+  {
+   "index": 24,
+   "title": "024-LangSmith的主要功能介绍",
+   "duration_seconds": 210.791,
+   "file_size_bytes": 1975666,
+   "created_at": "2026-08-02T22:17:47",
+   "file": "notes/024.md"
+  },
+  {
+   "index": 25,
+   "title": "025-认识消息与消息的两种格式",
+   "duration_seconds": 687.032,
+   "file_size_bytes": 6407807,
+   "created_at": "2026-08-02T22:17:47",
+   "file": "notes/025.md"
+  },
+  {
+   "index": 26,
+   "title": "026-4种消息对象中字段的说明",
+   "duration_seconds": 808.867,
+   "file_size_bytes": 7424135,
+   "created_at": "2026-08-02T22:17:48",
+   "file": "notes/026.md"
+  },
+  {
+   "index": 27,
+   "title": "027-对话历史的管理和优化",
+   "duration_seconds": 695.089,
+   "file_size_bytes": 6510679,
+   "created_at": "2026-08-02T22:17:48",
+   "file": "notes/027.md"
+  },
+  {
+   "index": 28,
+   "title": "028-案例：多轮对话聊天机器人",
+   "duration_seconds": 705.631,
+   "file_size_bytes": 6488612,
+   "created_at": "2026-08-02T22:17:48",
+   "file": "notes/028.md"
+  },
+  {
+   "index": 29,
+   "title": "029-content和content_blocks的使用",
+   "duration_seconds": 826.863,
+   "file_size_bytes": 7506371,
+   "created_at": "2026-08-02T22:17:48",
+   "file": "notes/029.md"
+  },
+  {
+   "index": 30,
+   "title": "030-ChatPromptTemplate的两种实例化方式和三种调用方式",
+   "duration_seconds": 1155.56,
+   "file_size_bytes": 10539393,
+   "created_at": "2026-08-02T22:17:48",
+   "file": "notes/030.md"
+  },
+  {
+   "index": 31,
+   "title": "031-ChatPromptTemplate初始化的6种参数类型",
+   "duration_seconds": 859.138,
+   "file_size_bytes": 7789519,
+   "created_at": "2026-08-02T22:17:49",
+   "file": "notes/031.md"
+  },
+  {
+   "index": 32,
+   "title": "032-部分变量预填充、消息占位符等的使用",
+   "duration_seconds": 980.625,
+   "file_size_bytes": 8969030,
+   "created_at": "2026-08-02T22:17:49",
+   "file": "notes/032.md"
+  },
+  {
+   "index": 33,
+   "title": "033-工具的调用方式与整体执行流程分析",
+   "duration_seconds": 1195.08,
+   "file_size_bytes": 11242329,
+   "created_at": "2026-08-02T22:17:49",
+   "file": "notes/033.md"
+  },
+  {
+   "index": 34,
+   "title": "034-不使用@tool方式定义工具",
+   "duration_seconds": 1151.18,
+   "file_size_bytes": 10484855,
+   "created_at": "2026-08-02T22:17:49",
+   "file": "notes/034.md"
+  },
+  {
+   "index": 35,
+   "title": "035-使用@tool装饰器定义工具：description和name",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/035.md"
+  },
+  {
+   "index": 36,
+   "title": "036-使用@tool装饰器定义工具：args_schema",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/036.md"
+  },
+  {
+   "index": 37,
+   "title": "037-案例1和2：使用args_schema和docstring",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/037.md"
+  },
+  {
+   "index": 38,
+   "title": "038-案例3-4：多工具的调用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/038.md"
+  },
+  {
+   "index": 39,
+   "title": "039-tool_choice参数的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/039.md"
+  },
+  {
+   "index": 40,
+   "title": "040-工具使用的实践经验总结",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/040.md"
+  },
+  {
+   "index": 41,
+   "title": "041-结构化输出的理解",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/041.md"
+  },
+  {
+   "index": 42,
+   "title": "042-Pydantic的基本使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/042.md"
+  },
+  {
+   "index": 43,
+   "title": "043-Pydantic高级特性：可选字段、默认值、枚举类型",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/043.md"
+  },
+  {
+   "index": 44,
+   "title": "044-Pydantic高级特性：列表提取、嵌套、限制条件",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/044.md"
+  },
+  {
+   "index": 45,
+   "title": "045-Pydantic模式的工作流程图解",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/045.md"
+  },
+  {
+   "index": 46,
+   "title": "046-TypedDict格式的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/046.md"
+  },
+  {
+   "index": 47,
+   "title": "047-JSON Schema格式的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/047.md"
+  },
+  {
+   "index": 48,
+   "title": "048-@dataclass格式的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/048.md"
+  },
+  {
+   "index": 49,
+   "title": "049-四种不同模式的类型校验情况",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/049.md"
+  },
+  {
+   "index": 50,
+   "title": "050-两种获取结构化结果的方式",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/050.md"
+  },
+  {
+   "index": 51,
+   "title": "051-Agent的概述",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/051.md"
+  },
+  {
+   "index": 52,
+   "title": "052-Agent实例化中模型的两种传入方式",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/052.md"
+  },
+  {
+   "index": 53,
+   "title": "053-Agent通过invoke()方式调用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/053.md"
+  },
+  {
+   "index": 54,
+   "title": "054-Agent绑定工具并调用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/054.md"
+  },
+  {
+   "index": 55,
+   "title": "055-工具调用流程分析、常见问题分析",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/055.md"
+  },
+  {
+   "index": 56,
+   "title": "056-设置agent的name和system_prompt",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/056.md"
+  },
+  {
+   "index": 57,
+   "title": "057-agent结构化输出的4种策略",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/057.md"
+  },
+  {
+   "index": 58,
+   "title": "058-ToolStrategy的schema设置结构化输出-Pydantic类型",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/058.md"
+  },
+  {
+   "index": 59,
+   "title": "059-ToolStrategy的schema设置结构化输出-其它几种方式",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/059.md"
+  },
+  {
+   "index": 60,
+   "title": "060-ToolStrategy的tool_message_content参数使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/060.md"
+  },
+  {
+   "index": 61,
+   "title": "061-Agent的高级用法：错误处理机制",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/061.md"
+  },
+  {
+   "index": 62,
+   "title": "062-设置Agent的流式输出策略",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/062.md"
+  },
+  {
+   "index": 63,
+   "title": "063-Agent的实战：多功能智能助手",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/063.md"
+  },
+  {
+   "index": 64,
+   "title": "064-为什么需要中间件、中间件的分类",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/064.md"
+  },
+  {
+   "index": 65,
+   "title": "065-SummarizationMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/065.md"
+  },
+  {
+   "index": 66,
+   "title": "066-HumanInTheLoopMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/066.md"
+  },
+  {
+   "index": 67,
+   "title": "067-PIIMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/067.md"
+  },
+  {
+   "index": 68,
+   "title": "068-TodoListMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/068.md"
+  },
+  {
+   "index": 69,
+   "title": "069-ModelCallLimitMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/069.md"
+  },
+  {
+   "index": 70,
+   "title": "070-ToolCallLimitMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/070.md"
+  },
+  {
+   "index": 71,
+   "title": "071-ModelFallbackMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/071.md"
+  },
+  {
+   "index": 72,
+   "title": "072-LLMToolSelectorMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/072.md"
+  },
+  {
+   "index": 73,
+   "title": "073-ToolRetryMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/073.md"
+  },
+  {
+   "index": 74,
+   "title": "074-ModelRetryMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/074.md"
+  },
+  {
+   "index": 75,
+   "title": "075-LLMToolEmulator中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/075.md"
+  },
+  {
+   "index": 76,
+   "title": "076-ContextEditingMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/076.md"
+  },
+  {
+   "index": 77,
+   "title": "077-FilesystemFileSearchMiddleware中间件的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/077.md"
+  },
+  {
+   "index": 78,
+   "title": "078-多个中间件组合及执行顺序",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/078.md"
+  },
+  {
+   "index": 79,
+   "title": "079-hook函数的理解",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/079.md"
+  },
+  {
+   "index": 80,
+   "title": "080-基于装饰器定义Node-style的钩子函数",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/080.md"
+  },
+  {
+   "index": 81,
+   "title": "081-基于类定义Node-style的钩子函数",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/081.md"
+  },
+  {
+   "index": 82,
+   "title": "082-装饰器参数can_jump_to的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/082.md"
+  },
+  {
+   "index": 83,
+   "title": "083-wrap_model_call的实现和使用场景",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/083.md"
+  },
+  {
+   "index": 84,
+   "title": "084-wrap_tool_call的实现和使用场景",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/084.md"
+  },
+  {
+   "index": 85,
+   "title": "085-装饰器和类方式的选择、hook函数执行顺序",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/085.md"
+  },
+  {
+   "index": 86,
+   "title": "086-记忆的概念和记忆的分类",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/086.md"
+  },
+  {
+   "index": 87,
+   "title": "087-短期记忆之基于内存的持久化器的实现",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/087.md"
+  },
+  {
+   "index": 88,
+   "title": "088-基于内存存储的工作原理和常见问题",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/088.md"
+  },
+  {
+   "index": 89,
+   "title": "089-腾讯云部署Linux服务器",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/089.md"
+  },
+  {
+   "index": 90,
+   "title": "090-PostgreSQL数据库的安装",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/090.md"
+  },
+  {
+   "index": 91,
+   "title": "091-远程服务器连接额外操作",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/091.md"
+  },
+  {
+   "index": 92,
+   "title": "092-短期记忆之PostgreSQL实现持久化存储",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/092.md"
+  },
+  {
+   "index": 93,
+   "title": "093-对比两种方式的不同",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/093.md"
+  },
+  {
+   "index": 94,
+   "title": "094-消息裁剪的治理策略",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/094.md"
+  },
+  {
+   "index": 95,
+   "title": "095-消息删除、摘要的治理策略",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/095.md"
+  },
+  {
+   "index": 96,
+   "title": "096-长期记忆的介绍和存储架构",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/096.md"
+  },
+  {
+   "index": 97,
+   "title": "097-put()和get()操作的演示",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/097.md"
+  },
+  {
+   "index": 98,
+   "title": "098-search()操作的演示",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/098.md"
+  },
+  {
+   "index": 99,
+   "title": "099-在工具中访问长期记忆（基于InMemoryStore）",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/099.md"
+  },
+  {
+   "index": 100,
+   "title": "100-在工具中访问长期记忆（基于PostgresStore）",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/100.md"
+  },
+  {
+   "index": 101,
+   "title": "101-在中间件中访问长期记忆",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/101.md"
+  },
+  {
+   "index": 102,
+   "title": "102-RAG模块的必要性",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/102.md"
+  },
+  {
+   "index": 103,
+   "title": "103-RAG工作流程和环境准备",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/103.md"
+  },
+  {
+   "index": 104,
+   "title": "104-TextLoader和CSVLoader的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/104.md"
+  },
+  {
+   "index": 105,
+   "title": "105-JSONLoader加载JSON文件",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/105.md"
+  },
+  {
+   "index": 106,
+   "title": "106-PyPDFLoader和MinerU加载pdf文件",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/106.md"
+  },
+  {
+   "index": 107,
+   "title": "107-其它格式文件的加载器",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/107.md"
+  },
+  {
+   "index": 108,
+   "title": "108-切分策略及TextSplitter中的三个核心方法",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/108.md"
+  },
+  {
+   "index": 109,
+   "title": "109-CharacterTextSplitter的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/109.md"
+  },
+  {
+   "index": 110,
+   "title": "110-RecursiveCharacterTextSplitter的使用",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/110.md"
+  },
+  {
+   "index": 111,
+   "title": "111-其它多种TextSplitter的使用演示",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/111.md"
+  },
+  {
+   "index": 112,
+   "title": "112-嵌入模型的初始化及文档向量化举例",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/112.md"
+  },
+  {
+   "index": 113,
+   "title": "113-向量数据库介绍、docker的安装和设置",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/113.md"
+  },
+  {
+   "index": 114,
+   "title": "114-Milvus的安装和数据模型说明",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/114.md"
+  },
+  {
+   "index": 115,
+   "title": "115-Milvus数据库的DDL操作",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/115.md"
+  },
+  {
+   "index": 116,
+   "title": "116-Milvus数据库的DML和DQL操作",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/116.md"
+  },
+  {
+   "index": 117,
+   "title": "117-项目Assistant客服知识库之全局配置、初始化Milvus",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/117.md"
+  },
+  {
+   "index": 118,
+   "title": "118-项目Assistant客服知识库之文档切分、向量化并写入Milvus",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/118.md"
+  },
+  {
+   "index": 119,
+   "title": "119-项目Assistant客服知识库之初始化Agent、检索函数",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/119.md"
+  },
+  {
+   "index": 120,
+   "title": "120-项目Assistant客服知识库之生产与回答生成",
+   "duration_seconds": null,
+   "file_size_bytes": null,
+   "created_at": null,
+   "file": "notes/120.md"
+  }
+ ]
+}
