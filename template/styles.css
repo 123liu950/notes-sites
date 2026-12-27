@@ -613,20 +613,32 @@ html[data-theme="dark"] .note-body code { color: #7ee2a0; }
 /* ---------------- 编辑正文 / 重新部署 ---------------- */
 .action-primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 650; }
 .action-primary:hover { color: #fff; filter: brightness(1.08); }
-.editor-card { margin-top: 16px; padding: 18px 22px 22px; }
-.editor-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font-size: 16px; }
-.editor-status { color: var(--text-3); font-size: 13.5px; }
+.editor-modal {
+  position: fixed; inset: 0; z-index: 55; background: var(--bg); color: var(--text);
+  display: flex; flex-direction: column; padding: 14px 18px 18px; box-sizing: border-box;
+}
+.editor-modal[hidden] { display: none; }
+.editor-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font-size: 16px; flex: none; }
+.editor-title {
+  font-size: 18px; font-weight: 700; white-space: nowrap; overflow: hidden;
+  text-overflow: ellipsis; max-width: 55vw;
+}
+.editor-status { color: var(--text-3); font-size: 13.5px; white-space: nowrap; }
 .editor-spacer { flex: 1; }
-.editor-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+.editor-close { flex: none; }
+.editor-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  flex: 1; min-height: 0; align-items: stretch;
+}
 .editor-text {
-  width: 100%; min-height: 560px; resize: vertical; box-sizing: border-box;
+  width: 100%; height: 100%; resize: none; box-sizing: border-box;
   background: var(--code-bg); color: var(--text); border: 1px solid var(--border);
   border-radius: 10px; padding: 14px 16px; font-family: var(--font-mono);
   font-size: 14.5px; line-height: 1.7; outline: none;
 }
 .editor-text:focus { border-color: var(--accent); }
 .editor-preview {
-  min-height: 560px; max-height: 78vh; overflow: auto; box-sizing: border-box;
+  height: 100%; overflow: auto; box-sizing: border-box;
   border: 1px solid var(--border-soft); border-radius: 10px; padding: 6px 20px 18px;
   background: var(--bg-soft);
 }

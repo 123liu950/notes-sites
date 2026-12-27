@@ -618,7 +618,7 @@ $('themeToggle').addEventListener('click', () => {
    前端轮询本篇 data JSON，直到 markdown 与保存内容一致。 */
 
 const editorEls = {
-  card: $('editorCard'), text: $('editorText'), preview: $('editorPreview'),
+  card: $('editorCard'), text: $('editorText'), preview: $('editorPreview'), title: $('editorTitle'),
   status: $('editorStatus'), modal: $('passwordModal'), pw: $('passwordInput'),
 };
 let passwordResolve = null;
@@ -754,12 +754,21 @@ $('btnEdit').addEventListener('click', async () => {
   if (!pw) return;
   editorEls.text.value = state.currentMarkdown || '';
   editorEls.status.textContent = '';
+  editorEls.title.textContent = els.title.textContent || '编辑正文';
   editorEls.card.hidden = false;
+  document.body.style.overflow = 'hidden';
   refreshPreview();
-  editorEls.card.scrollIntoView({ behavior: 'smooth', block: 'start' });
   editorEls.text.focus();
 });
-$('btnEditorCancel').addEventListener('click', () => { editorEls.card.hidden = true; });
+function closeEditor() {
+  editorEls.card.hidden = true;
+  document.body.style.overflow = '';
+}
+$('btnEditorCancel').addEventListener('click', closeEditor);
+$('btnEditorClose').addEventListener('click', closeEditor);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !editorEls.card.hidden && editorEls.modal.hidden) closeEditor();
+});
 
 async function postJson(url, payload) {
   const res = await fetch(url, {
@@ -813,7 +822,7 @@ $('btnEditorSave').addEventListener('click', async () => {
     const live = await pollUntilLive(slug, content);
     if (live) {
       editorEls.status.textContent = '已上线';
-      editorEls.card.hidden = true;
+      closeEditor();
       toast('修改已上线');
       loadNote(slug);
     } else {
